@@ -1,11 +1,20 @@
-# LRPD-5
-Sistematización de Metodos Estadisticos 
-# Descripción del proyecto
-Repositorio en GitHub destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, buscando mantener un flujo de trabajo ordenado y reproducible.
-
-# Herramientas y metodología
-RStudio
-Alcance: limpieza de datos, exploración, modelado y documentación de resultados
-
-# Estructura del repositorio
-- `README.md`: presentación y contexto general del proyecto.
+# Sistematización de Métodos Estadísticos
+## Descripción del proyecto
+Repositorio destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, utilizando documentos reproducibles.
+## Objetivo general
+Sistematizar los procedimientos de análisis estadístico para facilitar la interpretación, organización y reproducción de los resultados.
+## Objetivos específicos
+- Organizar y preparar bases de datos.
+- Aplicar métodos estadísticos descriptivos e inferenciales.
+- Elaborar tablas y gráficos estadísticos.
+- Interpretar los resultados obtenidos.
+- Documentar los procedimientos de análisis.
+## Metodología
+1. Recolección de datos.
+2. Limpieza y preparación de datos.
+3. Análisis estadístico descriptivo.
+4. Análisis estadístico inferencial.
+5. Visualización de resultados.
+6. Interpretación y conclusiones.
+## Estado del proyecto
+En desarrollo.
